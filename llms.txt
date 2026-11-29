@@ -1,0 +1,30 @@
+# GTA 3 mais 3
+
+> Guia de fã de GTA 6 (Grand Theft Auto VI) em português do Brasil: checklists de missões, colecionáveis e troféus, edições e preços, perguntas frequentes. Cada fato tem pelo menos duas fontes.
+
+Atualizado em 29/11/2026.
+
+## Fatos principais
+
+- Quando o GTA 6 foi lançado? GTA 6 foi lançado em 19 de novembro de 2026. No Brasil, a versão digital foi liberada à meia-noite (horário de Brasília) do dia 19. (fontes: https://criticalhits.com.br/games/gta-6-sera-liberado-a-meia-noite-de-19-de-novembro-no-brasil/, https://www.opovo.com.br/vidaearte/2026/11/18/gta-6-estreia-apos-13-anos-com-game-ja-disponivel-em-parte-do-mundo-veja-tudo-o-que-se-sabe.html, https://www.diariodepernambuco.com.br/tecnologia/2026/11/11729275-gta-6-tudo-o-que-voce-precisa-saber-antes-do-lancamento-desta-quinta-19.html)
+- Em quais plataformas dá para jogar GTA 6? No lançamento, GTA 6 saiu para PlayStation 5 e Xbox Series X|S. (fontes: https://www.buscape.com.br/console-de-video-game/conteudo/gta-6, https://www.ibtimes.co.uk/gta-6-release-date-pre-load-time-price-editions-platforms-confirmed-rockstar-1819557)
+- Quanto custa o GTA 6 no Brasil? A edição padrão de GTA 6 custa R$ 449,90 e a Ultimate Edition R$ 549,90 no Brasil. A melhoria para a Ultimate custa R$ 100,00 à parte (loja do Xbox, 27/11/2026). (fontes: https://www.xbox.com/pt-BR/games/store/grand-theft-auto-vi/9np019g7nzxt, https://tecnoblog.net/noticias/preco-de-gta-6-no-brasil-e-revelado-r-449/, https://www.legiaodosherois.com.br/2026/gta-6-jogo-chega-custando-ate-r-550-no-brasil-veja-precos-das-edicoes.html)
+- A Ultimate Edition de GTA 6 vale a pena? A Ultimate de GTA 6 traz 16 extras liberados do capítulo 1 ao 5, sem missão principal nova. Como a melhoria custa os mesmos R$ 100 depois, dá para começar na edição padrão e decidir durante o capítulo 1. (fontes: https://www.rockstargames.com/VI/editions/ultimate-edition, https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/, https://www.vice.com/en/article/gta-6-ultimate-edition-unlocks/)
+- Em que capítulo chega o Grotti Cheetah da Ultimate? O Grotti Cheetah da Ultimate Edition de GTA 6 só é liberado no capítulo 5. (fontes: https://www.gamespot.com/articles/how-to-get-all-gta-6-ultimate-edition-bonuses/, https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/, https://www.vice.com/en/article/gta-6-ultimate-edition-unlocks/)
+- Quais extras da Ultimate só funcionam no capítulo 1? A moto de trilha, o caiaque e a picape retrô do Jason (Vapid Ganado) só funcionam no capítulo 1 de GTA 6. (fontes: https://www.vice.com/en/article/gta-6-ultimate-edition-unlocks/, https://www.gamesradar.com/games/grand-theft-auto/gta-6-ultimate-edition-pre-order-bonuses/, https://criticalhits.com.br/games/edicao-ultimate-de-gta-6-libera-bonus-por-capitulos-e-limita-alguns-itens/)
+- Quantos troféus tem GTA 6? Tem platina? GTA 6 tem 55 troféus: 1 platina, O Vício Tem Preço! (Vice Got a Price!), 2 de ouro, 6 de prata e 46 de bronze. No Xbox são 55 conquistas, 1.000G. (fontes: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/, https://www.gtabase.com/gta-6/achievements, https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/)
+- Quantas missões tem a história de GTA 6? A história de GTA 6 tem prólogo e 5 capítulos. Os guias contam de 91 a 120 missões principais, conforme o jeito de contar (GTABase: 109). (fontes: https://www.gtabase.com/gta-6/missions, https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/, https://www.dexerto.com/wikis/gta-6/mission-list/)
+- Quanto custa o Pacote Vintage Vice City? O Pacote Vintage Vice City de GTA 6 custa R$ 25,90 na loja do Xbox (27/11/2026); antes foi brinde da pré-venda. (fontes: https://www.xbox.com/pt-BR/games/store/grand-theft-auto-vi/9np019g7nzxt, https://www.buscape.com.br/console-de-video-game/conteudo/gta-6)
+
+## Páginas
+
+- [Missões](missoes.html)
+- [Colecionáveis](colecionaveis.html)
+- [Troféus](trofeus.html)
+- [Edições e preços](ultimate-edition.html)
+- [Dinheiro](dinheiro.html)
+- [Travou?](travou.html)
+- [Como fazer](como-fazer.html)
+- [Perguntas](perguntas.html)
+
+Canal no YouTube: https://www.youtube.com/@gta3mais3
