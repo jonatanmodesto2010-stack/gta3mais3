@@ -62,7 +62,8 @@ a:hover { color: #7a2f9e; }
 .marca { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--tinta); font-weight: 900; font-size: 1.15rem; letter-spacing: .01em; }
 .marca .chip { background: var(--rosa); color: var(--tinta); border-radius: 10px; padding: 1px 10px; transform: rotate(-4deg); display: inline-block; }
 .menu { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
-.menu a { text-decoration: none; color: var(--cinza); font-weight: 800; padding: 8px 12px; border-radius: 999px; font-size: .95rem; }
+.menu a { text-decoration: none; color: var(--cinza); font-weight: 800; padding: 8px 10px; border-radius: 999px; font-size: .92rem; white-space: nowrap; }
+.menu { flex-wrap: nowrap; }
 .menu a:hover, .menu a[aria-current="page"] { background: var(--branco); color: var(--roxo); box-shadow: var(--sombra); }
 .menu-botao { display: none; margin-left: auto; background: var(--roxo); color: #fff; border: 0; border-radius: 999px; font: inherit; font-weight: 800; padding: 8px 16px; cursor: pointer; }
 

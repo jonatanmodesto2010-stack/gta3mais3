@@ -21,10 +21,11 @@ Atualizado em 29/11/2026.
 - [Missões](missoes.html)
 - [Colecionáveis](colecionaveis.html)
 - [Troféus](trofeus.html)
-- [Edições e preços](ultimate-edition.html)
+- [Edições](ultimate-edition.html)
 - [Dinheiro](dinheiro.html)
 - [Travou?](travou.html)
 - [Como fazer](como-fazer.html)
+- [Carros](carros.html)
 - [Perguntas](perguntas.html)
 
 Canal no YouTube: https://www.youtube.com/@gta3mais3
